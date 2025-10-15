@@ -13,4 +13,13 @@ concept_course_association = Table(
 )
 
 
-__all__ = ['concept_course_association']
+# Association table for many-to-many relationship between Concept and Problem
+concept_problem_association = Table(
+    'concept_problem',
+    Base.metadata,
+    Column('concept_id', String, ForeignKey('concepts.id'), primary_key=True),
+    Column('problem_id', String, ForeignKey('problems.id'), primary_key=True)
+)
+
+
+__all__ = ['concept_course_association', 'concept_problem_association']

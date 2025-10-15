@@ -4,7 +4,7 @@ Exports all models and associations for easy importing.
 """
 
 from .base import Base
-from .associations import concept_course_association
+from .associations import concept_course_association, concept_problem_association
 from .concept import Concept
 from .course import Course
 from .prerequisite import Prerequisite
@@ -18,6 +18,7 @@ from .problem_user import ProblemUser
 __all__ = [
     'Base',
     'concept_course_association',
+    'concept_problem_association',
     'Concept',
     'Course',
     'Prerequisite',
